@@ -60,7 +60,7 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">핵심 정리 3줄</h3><ol><li>2008년 금융위기로 은행과 정부에 대한 신뢰가 무너졌고, 7,000억 달러 규모의 구제금융이 분노를 키웠다.</li><li>2008년 10월 31일, 사토시 나카모토가 은행 없는 전자화폐의 설계도인 9페이지 백서를 공개해 이중지불 문제를 공개 장부로 풀었다.</li><li>2009년 1월 3일 제네시스 블록에는 구제금융 헤드라인이 새겨졌고, 사토시는 사라져 비트코인은 주인 없는 돈이 됐다.</li></ol></div>'
  +'<div class="card"><h3>확인 퀴즈</h3><p>답을 눌러 보세요. 틀린 문제는 복습의 오답 노트에 모여요.</p>'+quizHtml('l2')+'</div>'
  +recCard(['saylor','andreas'])
- +'<div class="next"><b>다음 시간 예고 — 3강. 발행량 2,100만 개와 반감기</b><p>왜 하필 2,100만 개일까요? 4년마다 찾아오는 반감기가 가격 사이클과 어떻게 이어지는지 알아봐요. (준비 중)</p><button class="view-btn" onclick="show(\'courses\')">강의 목록으로 →</button></div>';
+ +'<div class="next"><b>다음 시간 예고 — 3강. 발행량 2,100만 개와 반감기</b><p>왜 하필 2,100만 개일까요? 4년마다 찾아오는 반감기가 가격 사이클과 어떻게 이어지는지 알아봐요.</p><button class="view-btn" onclick="show(\'lec\',3)">3강으로 가기 →</button></div>';
  return head
  +'<div class="card"><h3>Review quiz — Lesson 1</h3><p>A quick check on what stuck from last time. Missed questions collect in your notebook, so tap without pressure.</p>'+quizHtml('l2rev')+'</div>'
  +'<div class="qbox"><div class="k">Today’s question</div><p>Why was Bitcoin born<br>in 2008, of all years?</p></div>'
@@ -86,6 +86,6 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">Three-line summary</h3><ol><li>The 2008 crisis shattered trust in banks and governments, and bailouts of up to $700 billion fueled the anger.</li><li>On October 31, 2008, Satoshi Nakamoto published a nine-page blueprint for bank-free electronic cash, solving double-spending with a public ledger.</li><li>The genesis block of January 3, 2009 carries the bailout headline — and Satoshi vanished, leaving Bitcoin ownerless.</li></ol></div>'
  +'<div class="card"><h3>Check-up quiz</h3><p>Tap an answer. Missed questions collect in the Review notebook.</p>'+quizHtml('l2')+'</div>'
  +recCard(['saylor','andreas'])
- +'<div class="next"><b>Next time — Lesson 3. The 21 Million Cap and the Halving</b><p>Why 21 million? And how the halving every four years connects to price cycles. (Coming soon)</p><button class="view-btn" onclick="show(\'courses\')">Back to courses →</button></div>';
+ +'<div class="next"><b>Next time — Lesson 3. The 21 Million Cap and the Halving</b><p>Why 21 million? And how the halving every four years connects to price cycles.</p><button class="view-btn" onclick="show(\'lec\',3)">Go to Lesson 3 →</button></div>';
 }
 });
