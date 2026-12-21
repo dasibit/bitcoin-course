@@ -63,7 +63,7 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">핵심 정리 3줄</h3><ol><li>새 비트코인은 약 10분마다 블록 보상로 생기고, 210,000블록(약 4년)마다 그 보상이 절반으로 줄어드는 반감기가 온다.</li><li>50 BTC에서 시작해 절반씩 줄어든 보상을 끝까지 더하면 총량은 2,100만 개에 수렴하고, 이미 약 96%가 발행됐다.</li><li>공급 일정은 코드로 확정돼 있지만 가격 상승이 보장되는 건 아니며, 희소성은 수요가 있을 때만 의미를 갖는다.</li></ol></div>'
  +'<div class="card"><h3>확인 퀴즈</h3><p>답을 눌러 보세요. 바로 정답과 해설이 나오고, 틀린 문제는 복습의 오답 노트에 모여요.</p>'+quizHtml('l3')+'</div>'
  +recCard(['binance','coinbase'])
- +'<div class="next"><b>다음 시간 예고 — 4강. 비트코인의 가격 사이클</b><p>반감기 이후 가격은 실제로 어땠을까요? 과거 사이클을 숫자로 확인하고, 어디까지 믿을 수 있는지 따져 봐요. (준비 중)</p><button class="view-btn" onclick="show(\'courses\')">강의 목록으로 →</button></div>';
+ +'<div class="next"><b>다음 시간 — 4강. 비트코인의 가격 사이클</b><p>반감기 이후 가격은 실제로 어땠을까요? 과거 사이클을 숫자로 확인하고, 어디까지 믿을 수 있는지 따져 봐요.</p><button class="view-btn" onclick="show(\'lec\',4)">4강 바로 보기 →</button></div>';
  return head
  +'<div class="card"><h3>Review quiz — Lesson 2</h3><p>A quick check on what stuck from last time. Missed questions collect in your notebook, so tap without pressure.</p>'+quizHtml('l3rev')+'</div>'
  +'<div class="qbox"><div class="k">Today’s question</div><p>Why 21 million, of all numbers?<br>And who enforces it?</p></div>'
@@ -92,6 +92,6 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">Three-line summary</h3><ol><li>New bitcoin appears as a block reward roughly every 10 minutes, and every 210,000 blocks (~4 years) that reward is cut in half — the halving.</li><li>Starting at 50 BTC and halving each era, total issuance converges on 21 million, about 96% of which is already issued.</li><li>The supply schedule is fixed in code, but a price rise is not guaranteed — scarcity only matters when demand exists.</li></ol></div>'
  +'<div class="card"><h3>Check-up quiz</h3><p>Tap an answer for instant feedback. Missed questions collect in the Review notebook.</p>'+quizHtml('l3')+'</div>'
  +recCard(['binance','coinbase'])
- +'<div class="next"><b>Next time — Lesson 4. Bitcoin’s Price Cycles</b><p>What actually happened to the price after past halvings? We check the cycle history in numbers — and how far to trust it. (Coming soon)</p><button class="view-btn" onclick="show(\'courses\')">Back to courses →</button></div>';
+ +'<div class="next"><b>Next — Lesson 4. Bitcoin’s Price Cycles</b><p>What actually happened to the price after past halvings? We check the cycle history in numbers — and how far to trust it.</p><button class="view-btn" onclick="show(\'lec\',4)">Open Lesson 4 →</button></div>';
 }
 });
