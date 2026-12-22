@@ -68,7 +68,7 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">핵심 정리 3줄</h3><ol><li>과거 네 번 모두 반감기 뒤 약 12~18개월에 고점이 왔고, 그 뒤 -77%에서 -85%의 깊은 하락이 이어졌다(이번 하락은 진행 중).</li><li>공급 충격, 심리, 돈의 흐름이 겹쳐 만든 패턴으로 보이며, 시장이 커질수록 상승 배수와 하락 폭은 점점 작아지고 있다.</li><li>표본이 네 번뿐이라 법칙이 아니며, 사이클은 날짜를 맞히는 달력이 아니라 계절을 가늠하는 지도로 써야 한다.</li></ol></div>'
  +'<div class="card"><h3>확인 퀴즈</h3><p>답을 눌러 보세요. 바로 정답과 해설이 나오고, 틀린 문제는 복습의 오답 노트에 모여요.</p>'+quizHtml('l4')+'</div>'
  +recCard(['binance','saylor'])
- +'<div class="next"><b>다음 시간 예고 — 5강. 금·달러와 비트코인의 관계</b><p>비트코인은 왜 “디지털 금”이라 불리고, 달러가 강해지면 왜 흔들릴까요? 세 자산을 나란히 놓고 비교해 봐요. (준비 중)</p><button class="view-btn" onclick="show(\'courses\')">강의 목록으로 →</button></div>';
+ +'<div class="next"><b>다음 시간 예고 — 5강. 금·달러와 비트코인의 관계</b><p>비트코인은 왜 “디지털 금”이라 불리고, 달러가 강해지면 왜 흔들릴까요? 세 자산을 나란히 놓고 비교해 봐요.</p><button class="view-btn" onclick="show(\'lec\',5)">5강 바로 보기 →</button></div>';
  return head
  +'<div class="card"><h3>Review quiz — Lesson 3</h3><p>A quick check on what stuck from last time. Missed questions collect in your notebook, so tap without pressure.</p>'+quizHtml('l4rev')+'</div>'
  +'<div class="qbox"><div class="k">Today’s question</div><p>Why does bitcoin’s price rise and fall<br>so hard roughly every four years?<br>Is it a law — or a coincidence?</p></div>'
@@ -102,6 +102,6 @@ render:function(){
  +'<div class="summary"><h3 style="margin:0">Three-line summary</h3><ol><li>All four times, the peak came about 12–18 months after a halving, followed by a deep fall of −77% to −85% (the current fall is still unfolding).</li><li>Supply shock, psychology, and money flows likely combine to make the pattern, and both rises and falls keep shrinking as the market grows.</li><li>Four examples do not make a law — use the cycle as a seasonal map, not a calendar of dates.</li></ol></div>'
  +'<div class="card"><h3>Check-up quiz</h3><p>Tap an answer for instant feedback. Missed questions collect in the Review notebook.</p>'+quizHtml('l4')+'</div>'
  +recCard(['binance','saylor'])
- +'<div class="next"><b>Next time — Lesson 5. Bitcoin, Gold, and the Dollar</b><p>Why is Bitcoin called “digital gold,” and why does it wobble when the dollar strengthens? We line the three assets up side by side. (Coming soon)</p><button class="view-btn" onclick="show(\'courses\')">Back to courses →</button></div>';
+ +'<div class="next"><b>Next time — Lesson 5. Bitcoin, Gold, and the Dollar</b><p>Why is Bitcoin called “digital gold,” and why does it wobble when the dollar strengthens? We line the three assets up side by side.</p><button class="view-btn" onclick="show(\'lec\',5)">Open Lesson 5 →</button></div>';
 }
 });
