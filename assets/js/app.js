@@ -151,7 +151,7 @@ function playVideo(btn){
  f.src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';
  f.title=title;
  f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
- f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+ f.setAttribute('referrerpolicy','no-referrer');
  f.setAttribute('allowfullscreen','');
  box.innerHTML='';box.appendChild(f);
 }
